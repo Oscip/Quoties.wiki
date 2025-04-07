@@ -21,7 +21,7 @@ Projektboard geführt                                3
 
 Dokumentation & ReadMe im Wiki                      3
 
-#Unsere Idee
+# Unsere Idee
 
 Unser Plan ist es, eine Applikation zu entwickeln, die dem Benutzer Zitate (Quotes) ausgibt und diese in eine beliebige Sprache übersetzen kann. Lieblingszitate können über unser Backend in einer externen Datenbank gespeichert und bei Bedarf wieder ausgegeben werden.
 
