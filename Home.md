@@ -23,8 +23,11 @@ Dokumentation & ReadMe im Wiki                      3
 
 # Unsere Idee
 
-Unser Plan ist es, eine Applikation zu entwickeln, die dem Benutzer Zitate (Quotes) ausgibt und diese in eine beliebige Sprache übersetzen kann. Lieblingszitate können über unser Backend in einer externen Datenbank gespeichert und bei Bedarf wieder ausgegeben werden.
 
-Am Projekt beteiligt sind Oscar, Mike und Fabian. Oscar und Fabian konzentrieren sich hauptsächlich auf das Backend, während Mike das Frontend übernimmt. Da wir nach dem Scrum-Prinzip arbeiten, ist es kein Problem, wenn man zeitweise auch an Aufgaben arbeitet, die nicht direkt zum eigenen Bereich gehören.
+Unser Plan ist es, eine Applikation zu entwickeln, die dem Benutzer ein zufälliges Wort anzeigt, zusammen mit einer kurzen Erklärung und einer passenden Quote. Alle Inhalte sollen übersetzbar sein, sodass Nutzerinnen und Nutzer die Sprache frei wählen können.
 
-Unser Ziel ist ein gut strukturiertes und organisiertes Endprodukt, wobei für uns der Weg dorthin wichtiger ist als das Ziel selbst. Wir sehen das Projekt als Übung zur Optimierung unseres Umgangs mit der Umgebung Git, möchten jedoch die Qualität des Endprodukts keinesfalls vernachlässigen.
+Lieblingswörter können über unser Backend in einer externen Datenbank gespeichert und bei Bedarf wieder angezeigt werden. So entsteht eine persönliche Sammlung an markierten Wörtern.
+
+Am Projekt beteiligt sind Oscar, Mike und Fabian. Oscar und Fabian kümmern sich hauptsächlich um das Backend, während Mike das Frontend übernimmt. Da wir nach dem Scrum-Prinzip arbeiten, übernehmen wir bei Bedarf auch Aufgaben ausserhalb unseres primären Bereichs.
+
+Unser Ziel ist ein durchdachtes, funktionales Endprodukt. Im Mittelpunkt steht für uns der Lernprozess, insbesondere im Umgang mit Git und der praktischen Umsetzung von Backend-/ und Frontend-Komponenten. Trotzdem legen wir grossen Wert darauf, dass auch das Ergebnis überzeugt.
