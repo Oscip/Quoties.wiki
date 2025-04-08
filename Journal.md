@@ -1,10 +1,23 @@
 # 01.04.2025
 
-An diesem Dienstag war der Projektbeginn wobei wir und zusammengeschlossen haben. Oscar Mike und Fabian haben im Plenum zusammen einen Grundsatz für das Projekt erstellt. Es sollte eine Applikation sein die dir eine Random Quote (Zitat) ausgibt und du dieses dann in eine beliebige Sprache übersetzen kannst. Wir haben unser Repository aufgestellt, namens Quoties, und alles hinzugefügt was es braucht. Wir haben eine Kurze Einleitung mit unseren Aufgaben und unserer Idee, einem Projekt mit den passenden issues. Die Issues haben wir mit Prioritäten versehen und mit der momentan geschätzten grösse/ Aufwand. 
+An diesem Dienstag war der Projektbeginn.
+Wir haben uns als Team, Oscar, Mike und Fabian, zusammengeschlossen und im Plenum gemeinsam die Grundidee für unser Projekt entwickelt. Unser Ziel war es, eine Applikation zu erstellen, die dem Nutzer ein zufälliges Zitat („Random Quote“) anzeigt, welches er in eine beliebige Sprache übersetzen kann.
+
+Wir haben das GitHub-Repository mit dem Namen Quoties aufgesetzt und alle nötigen Grundlagen hinzugefügt. Dazu gehören eine kurze Einleitung mit unserer Projektidee und der Aufgabenverteilung sowie ein Projektplan mit passenden Issues.
+
+Die Issues haben wir priorisiert und jeweils mit einer Einschätzung zum Aufwand bzw. zur Grösse versehen, um den Arbeitsprozess effizient zu strukturieren.
+
+ 
 
 # 08.04.2025
 
+Heute haben wir unser Konzept etwas geändert. Wir haben uns dazu entschieden, die Applikation nützlicher und alltagstauglicher zu gestalten. Anstatt wie ursprünglich geplant, setzen wir nun auf eine neue Idee:
 
+Die App zeigt dem Benutzer ein zufälliges Wort mit der passenden Erklärung. Zusätzlich wird eine inspirierende oder passende Quote zu diesem Wort angezeigt. Alle Inhalte sollen weiterhin mehrsprachig verfügbar sein.
+
+Für das Backend planen wir ein einfaches Favoriten-System: Wenn einem ein Wort besonders gefällt oder man es nicht vergessen möchte, kann man es als „Favorite“ markieren. Diese markierten Wörter sind dann jederzeit wieder abrufbar.
+
+Wir haben unser Konzept entsprechend umgeschrieben und mit der Umsetzung begonnen. momentan haben wir einen randomiser der noch nicht an eine API angebunden ist, was aber noch kommen mag.
 # 15.04.2025
 # 22.04.2025
 # 29.04.2025
