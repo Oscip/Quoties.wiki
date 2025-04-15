@@ -2,8 +2,8 @@ Welcome to the Quoties wiki!
 
 
 # Autoren
-Oscar
 Fabian
+Oscar
 Mike
 
 # Kriterien
