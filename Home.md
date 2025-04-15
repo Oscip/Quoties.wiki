@@ -1,6 +1,10 @@
 Welcome to the Quoties wiki!
 
 
+# Autoren
+Oscar
+Fabian
+Mike
 
 # Kriterien
 Architektur der Applikation (Java Spring Boot usw.) 3
