@@ -1,0 +1,1 @@
+Dies ist unsere wirtschaftliche Analyse zur Quoties-App
