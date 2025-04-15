@@ -29,9 +29,9 @@ Zum Schluss haben wir das Frontend mit CSS Grid gestaltet und erste Layout-Kompo
 # 22.04.2025
 Ferien
 # 29.04.2025
-Ferien
+Sprachaufenthalt
 # 06.05.2025
-Irland
+Sprachaufenhalt
 # 13.05.2025
 # 20.05.2025
 # 27.05.2025
