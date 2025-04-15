@@ -27,8 +27,11 @@ Anschliessend haben wir mit dem Backend in Spring Boot begonnen. Die REST-API un
 
 Zum Schluss haben wir das Frontend mit CSS Grid gestaltet und erste Layout-Komponenten eingebaut. Die App wirkt dadurch bereits aufgeräumt und benutzerfreundlich.
 # 22.04.2025
+Ferien
 # 29.04.2025
+Ferien
 # 06.05.2025
+Irland
 # 13.05.2025
 # 20.05.2025
 # 27.05.2025
