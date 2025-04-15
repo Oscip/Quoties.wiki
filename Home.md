@@ -32,6 +32,6 @@ Am Projekt beteiligt sind Oscar, Mike und Fabian. Oscar und Fabian kümmern sich
 
 Unser Ziel ist ein durchdachtes, funktionales Endprodukt. Im Mittelpunkt steht für uns der Lernprozess, insbesondere im Umgang mit Git und der praktischen Umsetzung von Backend-/ und Frontend-Komponenten. Trotzdem legen wir grossen Wert darauf, dass auch das Ergebnis überzeugt.
 
-# Unsere Idee
+# Das Design
 
 https://www.figma.com/design/M46zco0m4PGpDrR9Kogrve/Quoties?node-id=0-1&t=1n47f5Hz57vNd0Ey-1
