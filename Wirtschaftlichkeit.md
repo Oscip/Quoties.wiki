@@ -22,7 +22,7 @@ Zusammengefasst: Unsere App bewegt sich in einem Markt mit oligopolistischen Str
 
 
 # Angebot-Nachfrage Diagramm
-
+![Angebot  & Nachfrage](https://github.com/Oscip/Quoties/blob/main/angebots_nachfrage_erweitert.png)
 # SWOT-Analyse
 Stärken (Strengths): Duden-Qualität, Übersetzungsfunktion, Zitat gibt Kontext, einfaches Interface
 
