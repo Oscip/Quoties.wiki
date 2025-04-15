@@ -19,6 +19,13 @@ Für das Backend planen wir ein einfaches Favoriten-System: Wenn einem ein Wort 
 
 Wir haben unser Konzept entsprechend umgeschrieben und mit der Umsetzung begonnen. momentan haben wir einen randomiser der noch nicht an eine API angebunden ist, was aber noch kommen mag.
 # 15.04.2025
+Heute haben wir unsere Arbeit auf GitHub strukturiert und alle Aufgaben als Issues erfasst und priorisiert. So konnten wir systematisch am Projekt weiterarbeiten.
+
+Im Wirtschaftsteil haben wir ein Angebot-Nachfrage-Diagramm, eine SWOT-Analyse und ein Freemium-Payment-Modell ausgearbeitet. Damit haben wir unsere Zielgruppe, Stärken und Marktpotenzial klarer definiert.
+
+Anschliessend haben wir mit dem Backend in Spring Boot begonnen. Die REST-API unterstützt das Speichern von Favoriten, und wir haben sie mit TDD entwickelt, um sauberen, getesteten Code zu garantieren.
+
+Zum Schluss haben wir das Frontend mit CSS Grid gestaltet und erste Layout-Komponenten eingebaut. Die App wirkt dadurch bereits aufgeräumt und benutzerfreundlich.
 # 22.04.2025
 # 29.04.2025
 # 06.05.2025
