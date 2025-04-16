@@ -33,7 +33,7 @@ Chancen (Opportunities): Nachfrage nach tieferem Sprachenlernen, Einsatz im Unte
 Risiken (Threats): Konkurrenz durch große Anbieter, evtl. Lizenzkosten für bestimmte Zitate, technische Fehlerquellen durch mehrere APIs
 
 # Payment Model
-💰 Payment Model (Freemium-Modell)
+Payment Model (Freemium-Modell)
 Unsere App ist im Grundangebot kostenlos. Nutzer*innen können:
 
 * Jeden Tag ein neues Wort anschauen
