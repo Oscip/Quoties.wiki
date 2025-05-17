@@ -43,7 +43,7 @@ https://www.figma.com/design/M46zco0m4PGpDrR9Kogrve/Quoties?node-id=0-1&t=1n47f5
 # APIs 
 
 Für unsere Wörter:
-https://unofficialurbandictionaryapi.com/
+https://random-word-api.vercel.app/api?words=1
 
 Um aus den Wörtern Zitate zumachen:
 https://github.com/lukePeavey/quotable
