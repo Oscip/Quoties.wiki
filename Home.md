@@ -45,6 +45,9 @@ https://www.figma.com/design/M46zco0m4PGpDrR9Kogrve/Quoties?node-id=0-1&t=1n47f5
 Für unsere Wörter:
 https://random-word-api.vercel.app/api?words=1
 
+Um die Definition zu holen:
+https://api.dictionaryapi.dev/api/v2/entries/en/<word>
+
 Um aus den Wörtern Zitate zumachen:
 https://github.com/lukePeavey/quotable
 
