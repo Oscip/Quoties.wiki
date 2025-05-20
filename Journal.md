@@ -34,6 +34,7 @@ Zum Schluss haben wir das Frontend mit CSS Grid gestaltet und erste Layout-Kompo
 ## Sprachaufenhalt
 # 13.05.2025
 # 20.05.2025
+Heute haben wir am Backend und Frontend gearbeitet. Beim Frontend haben wir die UI Komponenten angepasst
 # 27.05.2025
 # 03.06.2025
 # 10.06.2025
