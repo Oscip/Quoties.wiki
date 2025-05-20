@@ -33,10 +33,13 @@ Zum Schluss haben wir das Frontend mit CSS Grid gestaltet und erste Layout-Kompo
 # 06.05.2025
 ## Sprachaufenhalt
 # 13.05.2025
+## Sporttag
 # 20.05.2025
 Heute haben wir am Backend und Frontend gearbeitet. 
 
-Beim Frontend haben wir die UI-Komponenten angepasst sowie die Farben. Dabei haben wir auch Styling Fehler gefixed
+Beim Frontend haben wir die UI-Komponenten angepasst sowie die Farben. Dabei haben wir auch Styling Fehler gefixed.
+
+Beim Backend haben wir an der Verknüpfung der APIS gearbeitet, bei dennen es Probleme gab, da die meisten der ausgwählten APIS gerade Momentan Probleme mit ihren Server haben. Deshalb mussten wir neue APIS finden und eines davon erfordert Leider eine API Key. Beim laufen der Sprinboot Applikation gab es viele Probleme mit der Verbindung zur Datenbank, was wir nach einer langen Weile wieder repariert haben. Dann haben wir den APIS Request geschickt und dann ihre Antwort in eine variable gespeichert und dies dann alles in der Datenbank weitergegeben. Dabei haben wir eine Random Generator API verknüpft eine Definition des Wortes API, eine Quote mit dem Wort API und eine Übersetzung API verknüpft und sie dann auch so verwendet das sie funktionieren und dann ihre Ergebnisse zusammen in eine Datenbank gespeichert. Die Datenbank musste auch angepasst werden und teilweise auch von neu erstellt werden, da das Modell neustrukturiert werden musste da wir andere APIS verwendet haben die auch teilweise andere Informationen geben.
 
 # 27.05.2025
 # 03.06.2025
