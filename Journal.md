@@ -45,6 +45,8 @@ Im Backend haben wir an der Anbindung verschiedener APIs gearbeitet. Dabei sind 
 # 27.05.2025
 
 Im Backend haben wir daran gearbeitet die Request besser zu Gestalten für das Frontend. Wir haben eine Überprüfung gemacht, die schaut, das alle Werte gegeben sind, da manche API, die wir verwenden, nicht immer die Daten herausgeben. Dazu noch eine SQL Datei & Docker compose file erstellt, damit andere von der Gruppe das Backend auch zum laufen bringen können. Auch noch den Code teilweise kommentiert damit es einfacher ist zu Verstehen.
+
+Der API-Call zum Spring Boot Backend wurde im Frontend vorübergehend auskommentiert, da Fehler den Ablauf störten. Eine Sounddatei wurde ins Frontend integriert, um Nutzerfeedback akustisch zu unterstützen. Der Call wurde angepasst, sodass vor der Ausführung eine Wartezeit von fünf Sekunden eingehalten wird, um den Sound vollständig abzuspielen. Anschliessend wurde der aktuelle Frontend-Stand erfolgreich in den Hauptbranch gemerged. Der nächste Schritt ist die Fehlerbehebung am Backend-Call, um die Anbindung wieder zu aktivieren.
 # 03.06.2025
 # 10.06.2025
 # 17.06.2025
