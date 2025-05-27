@@ -1,31 +1,27 @@
-Welcome to the Quoties wiki!
+
+# Welcome to the Quoties wiki!
 
 
-# Autoren
-Oscar <br/>
-Mike <br/>
-Fabian
+## Autoren
+Oscar Peach<br/>
+Mike Zogheib <br/>
+Fabian Beck
 
-# Kriterien
-Architektur der Applikation (Java Spring Boot usw.) 3
+## Kriterienübersicht
 
-Datenquellen min. 2                                 3 
-  
-Kombination & Komplexität der externen Daten        3
+| Kriterium                                           | Erfüllt (1–3) |
+|-----------------------------------------------------|---------------|
+| Architektur der Applikation (Spring Boot etc.)      | 3             |
+| Mind. zwei Datenquellen                             | 3             |
+| Kombination & Komplexität externer Daten            | 3             |
+| Idee & Umsetzung (Originalität)                     | 3             |
+| Lokale Speicherung (MySQL, JDBC, JPA)               | 3             |
+| Subjektiver Eindruck der Lehrperson                 | 3             |
+| Journal als `.md`                                   | 3             |
+| Projektboard gepflegt                               | 3             |
+| Dokumentation & ReadMe im Wiki vorhanden            | 3             |
 
-Idee & Umsetzung (Originalität!)                    3
-
-Lokale Speicherung (MySQL, JDBC, JPA)               3
-
-Subjektiver Eindruck der Lehrperson                 3
-
-Journal als .md                                     3
-
-Projektboard geführt                                3
-
-Dokumentation & ReadMe im Wiki                      3
-
-# Unsere Idee
+## Unsere Idee
 
 
 Unser Plan ist es, eine Applikation zu entwickeln, die dem Benutzer ein zufälliges Wort anzeigt, zusammen mit einer kurzen Erklärung und einer passenden Quote. Alle Inhalte sollen übersetzbar sein, sodass Nutzerinnen und Nutzer die Sprache frei wählen können.
@@ -36,11 +32,11 @@ Am Projekt beteiligt sind Oscar, Mike und Fabian. Oscar und Fabian kümmern sich
 
 Unser Ziel ist ein durchdachtes, funktionales Endprodukt. Im Mittelpunkt steht für uns der Lernprozess, insbesondere im Umgang mit Git und der praktischen Umsetzung von Backend-/ und Frontend-Komponenten. Trotzdem legen wir grossen Wert darauf, dass auch das Ergebnis überzeugt.
 
-# Design
+## Design
 
 https://www.figma.com/design/M46zco0m4PGpDrR9Kogrve/Quoties?node-id=0-1&t=1n47f5Hz57vNd0Ey-1
 
-# APIs 
+## APIs 
 
 Für unsere Wörter:
 https://random-word-api.vercel.app/api?words=1
@@ -54,15 +50,19 @@ https://github.com/lukePeavey/quotable
 Um alles nach Wunsch zu übersetzen:
 https://libretranslate.de/translate
 
-# Arbeitsteilung
+## Arbeitsteilung
 
-Oscar: Backend
+**Oscar** – Backend  
+**Mike** – Frontend  
+**Fabian** – Repository, Organisation, Kommunikation
 
-Mike: Frontend
+Details zur aktuellen Aufgabenzuteilung sind in den GitHub-Issues und im Projektboard dokumentiert.
 
-Fabian: Repository & Organisation
 
-Genauere Einteilung in der Projektplanung/issues zu finden
+## Projektboard & Journal
+
+- [Projektboard (GitHub)](https://github.com/users/Oscip/projects/6)
+- [Journal (Markdown)](https://github.com/Oscip/Quoties/wiki/Journal)
 
 
 
