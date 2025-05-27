@@ -57,8 +57,12 @@ https://libretranslate.de/translate
 # Arbeitsteilung
 
 Oscar: Backend
+
 Mike: Frontend
-Fabian: Repo & Organisation
+
+Fabian: Repository & Organisation
+
+Genauere Einteilung in der Projektplanung/issues zu finden
 
 
 
