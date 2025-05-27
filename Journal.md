@@ -27,19 +27,20 @@ Anschliessend haben wir mit dem Backend in Spring Boot begonnen. Die REST-API un
 
 Zum Schluss haben wir das Frontend mit CSS Grid gestaltet und erste Layout-Komponenten eingebaut. Die App wirkt dadurch bereits aufgeräumt und benutzerfreundlich.
 # 22.04.2025
-## Ferien
+Ferien
 # 29.04.2025
-## Sprachaufenthalt
+Sprachaufenthalt
 # 06.05.2025
-## Sprachaufenhalt
+Sprachaufenhalt
 # 13.05.2025
-## Sporttag
+Sporttag
 # 20.05.2025
-Heute haben wir am Backend und Frontend gearbeitet. 
 
-Beim Frontend haben wir die UI-Komponenten angepasst sowie die Farben. Dabei haben wir auch Styling Fehler gefixed. Das grösste Problem, dem wir uns stellen mussten, war dass die Hintergrundfarbe für die Page nicht vollständig angewendet wurden, also es gab weisse Flächen. Dieses Problem schafften wir jedoch zu beheben. Ausserdem wurde die Positionierung von den Header Elementen etwas verändert. Zudem wird wahrscheinlich das ganz linke Element im UI-Prototyp nicht übernommen werden, da es überflüssig ist und keinen Nutzen hat. Zwar wollten wir den Button der ja eigentlich ein Feature ist, bereits mit dem "dev" Branch mergen, sind aber zum Schluss gekommen, dass ohne eine "onClick" Eigenschaft die die Daten dann auch tatsächlich herholt, das Feature noch nicht fertig ist und daher noch nicht gemergt wird. Wir werden uns im Team noch darüber verständigen wie die API genau zu implementieren ist, damit im Frontend alles dargestellt werden kann, was nötig ist. Sobald der Button tatsächlich den API-Call macht können wir dieses Feature in den "dev" Branch tun.
+Beim Frontend haben wir die UI-Komponenten sowie die Farben angepasst. Dabei haben wir auch Styling-Fehler gefixt. Das grösste Problem, dem wir uns stellen mussten, war, dass die Hintergrundfarbe für die Page nicht vollständig angewendet wurde, es gab also weisse Flächen. Dieses Problem konnten wir jedoch beheben. Ausserdem wurde die Positionierung der Header-Elemente etwas verändert. Zudem wird wahrscheinlich das ganz linke Element im UI-Prototyp nicht übernommen, da es überflüssig ist und keinen Nutzen hat. Zwar wollten wir den Button, der ja eigentlich ein Feature ist, bereits mit dem "dev"-Branch mergen, sind aber zum Schluss gekommen, dass ohne eine "onClick"-Eigenschaft, die die Daten dann auch tatsächlich herholt, das Feature noch nicht fertig ist und daher noch nicht gemergt wird. Wir werden uns im Team noch darüber verständigen, wie die API genau zu implementieren ist, damit im Frontend alles dargestellt werden kann, was nötig ist. Sobald der Button tatsächlich den API-Call macht, können wir dieses Feature in den "dev"-Branch übernehmen.
 
-Beim Backend haben wir an der Verknüpfung der APIS gearbeitet, bei dennen es Probleme gab, da die meisten der ausgwählten APIS gerade Momentan Probleme mit ihren Server haben. Deshalb mussten wir neue APIS finden und eines davon erfordert Leider eine API Key. Beim laufen der Sprinboot Applikation gab es viele Probleme mit der Verbindung zur Datenbank, was wir nach einer langen Weile wieder repariert haben. Dann haben wir den APIS Request geschickt und dann ihre Antwort in eine variable gespeichert und dies dann alles in der Datenbank weitergegeben. Dabei haben wir eine Random Generator API verknüpft eine Definition des Wortes API, eine Quote mit dem Wort API und eine Übersetzung API verknüpft und sie dann auch so verwendet das sie funktionieren und dann ihre Ergebnisse zusammen in eine Datenbank gespeichert. Die Datenbank musste auch angepasst werden und teilweise auch von neu erstellt werden, da das Modell neustrukturiert werden musste da wir andere APIS verwendet haben die auch teilweise andere Informationen geben.
+
+
+Im Backend haben wir an der Anbindung verschiedener APIs gearbeitet. Dabei sind einige Probleme aufgetreten, weil viele der ursprünglich ausgewählten Schnittstellen aktuell mit Serverproblemen zu kämpfen haben. Aus diesem Grund mussten wir neue APIs finden und einbinden. Eine davon benötigt leider einen API-Key, was zusätzlichen Aufwand bedeutet hat. Auch die Spring-Boot-Anwendung hat uns vor Herausforderungen gestellt, insbesondere bei der Verbindung zur Datenbank. Nach längerer Fehlersuche konnten wir das Problem schliesslich beheben. Danach haben wir API-Requests abgesetzt, die erhaltenen Antworten in Variablen gespeichert und diese an die Datenbank weitergeleitet. Wir haben unter anderem eine API verwendet, die Zufallswörter liefert, eine zur Definition des Begriffs „API“, eine weitere für passende Zitate und eine Übersetzungs-API. Die Einbindung und Verarbeitung der Daten hat soweit funktioniert, sodass alle Ergebnisse korrekt in der Datenbank gespeichert werden konnten. Da sich durch den Wechsel der APIs auch die gelieferten Daten leicht verändert haben, mussten wir unser Datenmodell anpassen. Teilweise war es notwendig, die Datenbank neu aufzusetzen, um die neuen Anforderungen abzudecken.
 
 # 27.05.2025
 # 03.06.2025
