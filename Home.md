@@ -54,7 +54,7 @@ https://github.com/lukePeavey/quotable
 Um alles nach Wunsch zu übersetzen:
 https://libretranslate.de/translate
 
-#Arbeitsteilung
+# Arbeitsteilung
 
 Oscar: Backend
 Mike: Frontend
