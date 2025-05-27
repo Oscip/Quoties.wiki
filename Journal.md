@@ -42,7 +42,9 @@ Beim Frontend haben wir die UI-Komponenten sowie die Farben angepasst. Dabei hab
 
 Im Backend haben wir an der Anbindung verschiedener APIs gearbeitet. Dabei sind einige Probleme aufgetreten, weil viele der ursprünglich ausgewählten Schnittstellen aktuell mit Serverproblemen zu kämpfen haben. Aus diesem Grund mussten wir neue APIs finden und einbinden. Eine davon benötigt leider einen API-Key, was zusätzlichen Aufwand bedeutet hat. Auch die Spring-Boot-Anwendung hat uns vor Herausforderungen gestellt, insbesondere bei der Verbindung zur Datenbank. Nach längerer Fehlersuche konnten wir das Problem schliesslich beheben. Danach haben wir API-Requests abgesetzt, die erhaltenen Antworten in Variablen gespeichert und diese an die Datenbank weitergeleitet. Wir haben unter anderem eine API verwendet, die Zufallswörter liefert, eine zur Definition des Begriffs „API“, eine weitere für passende Zitate und eine Übersetzungs-API. Die Einbindung und Verarbeitung der Daten hat soweit funktioniert, sodass alle Ergebnisse korrekt in der Datenbank gespeichert werden konnten. Da sich durch den Wechsel der APIs auch die gelieferten Daten leicht verändert haben, mussten wir unser Datenmodell anpassen. Teilweise war es notwendig, die Datenbank neu aufzusetzen, um die neuen Anforderungen abzudecken.
 
-# 27.05.2025
+# 27.05.2025$
+
+Im Backend haben wir daran gearbeitet die Request besser zu Gestalten für das Frontend. Wir haben eine Überprüfung gemacht, die schaut, das alle Werte gegeben sind, da manche API, die wir verwenden, nicht immer die Daten herausgeben. Dazu noch eine SQL Datei & Docker compose file erstellt, damit andere von der Gruppe das Backend auch zum laufen bringen können. Auch noch den Code teilweise kommentiert damit es einfacher ist zu Verstehen.
 # 03.06.2025
 # 10.06.2025
 # 17.06.2025
