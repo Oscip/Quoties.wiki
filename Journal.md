@@ -48,6 +48,11 @@ Im Backend haben wir daran gearbeitet die Request besser zu Gestalten für das F
 
 Der API-Call zum Spring Boot Backend wurde im Frontend vorübergehend auskommentiert, da Fehler den Ablauf störten. Eine Sounddatei wurde ins Frontend integriert, um Nutzerfeedback akustisch zu unterstützen. Der Call wurde angepasst, sodass vor der Ausführung eine Wartezeit von fünf Sekunden eingehalten wird, um den Sound vollständig abzuspielen. Anschliessend wurde der aktuelle Frontend-Stand erfolgreich in den Hauptbranch gemerged. Der nächste Schritt ist die Fehlerbehebung am Backend-Call, um die Anbindung wieder zu aktivieren.
 # 03.06.2025
+# 08.06.2025
+
+Im Frontend wurde vom "Mike" Branch ein wichtiges Feature in den dev Branch gemerged. Dabei gab es einen Merge-Konflikt, den wir beheben mussten, damit das Frontend problemlos API-Calls über das Backend machen kann. Anschliessend haben wir den "Mike" Branch gelöscht und wieder basierend auf dem neuesten Stand von dev einen neuen "Mike" Branch erstellt, damit man auf diesem Branch nun mit dem neuesten Stand der Applikation weiterhin das Frontend entwickeln kann, für das Mike zuständig ist. Das Feature für das Holen der Daten zur Darstellung im Frontend ist einsatzbereit und in späteren Commits werden auch noch die nötigen UI-Elemente implementiert wo die Daten dargestellt werden.
+
+Im Backend wurde etwas geändert, das eben für den Merge-Konflikt verantwortlich war. Und zwar ist es eine Annotation um die localhost-Adresse des Frontends zuzulassen für Backend-Requests. Ohne diese Annotation warf Next.js trotz funktionierendem Backend sonst weiterhin eine Fehlermeldung auf, welche sich nicht umgingen liess. Ausser dieser Annotation wurde nur noch ein Import hinzugefügt für die Annotation selber.
 # 10.06.2025
 # 17.06.2025
 # 24.06.2025
