@@ -53,6 +53,13 @@ Der API-Call zum Spring Boot Backend wurde im Frontend vorübergehend auskomment
 Im Frontend wurde vom "Mike" Branch ein wichtiges Feature in den dev Branch gemerged. Dabei gab es einen Merge-Konflikt, den wir beheben mussten, damit das Frontend problemlos API-Calls über das Backend machen kann. Anschliessend haben wir den "Mike" Branch gelöscht und wieder basierend auf dem neuesten Stand von dev einen neuen "Mike" Branch erstellt, damit man auf diesem Branch nun mit dem neuesten Stand der Applikation weiterhin das Frontend entwickeln kann, für das Mike zuständig ist. Das Feature für das Holen der Daten zur Darstellung im Frontend ist einsatzbereit und in späteren Commits werden auch noch die nötigen UI-Elemente implementiert wo die Daten dargestellt werden.
 
 Im Backend wurde etwas geändert, das eben für den Merge-Konflikt verantwortlich war. Und zwar ist es eine Annotation um die localhost-Adresse des Frontends zuzulassen für Backend-Requests. Ohne diese Annotation warf Next.js trotz funktionierendem Backend sonst weiterhin eine Fehlermeldung auf, welche sich nicht umgingen liess. Ausser dieser Annotation wurde nur noch ein Import hinzugefügt für die Annotation selber.
-# 10.06.2025
+
+# 09.06.2025
+
+Im Frontend wurden die ersten grösseren Elemente des UI-Prototyps in die Applikation übernommen, dabei haben wir zuerst die richtige Position der Elemente zuerst mit Platzhalter-Elementen herausgefunden, und dann noch hinzugefügt, dass der Inhalt der Platzhalter durch API-Daten ersetzt wird. Hinzugefügt werden muss noch das gleiche für Englisch und es müssen noch einige kleinere Dinge angepasst werden, wie Fallback-Code, da das Frontend trotz korrekter Implementierung manchmal einen Fehler, wahrscheinlich wegen der API-Daten, aufwirft.
+
+Im Backend haben wir nichts geändert und es werden wahrscheinlich keine grossen Änderungen im Backend mehr folgen.
+
+# 10.06.2025 (ÜK)
 # 17.06.2025
 # 24.06.2025
