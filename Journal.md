@@ -65,7 +65,7 @@ Im Backend haben wir nichts geändert und es werden wahrscheinlich keine grossen
 
 # 11.06.2025
 
-Im Frontend wurde heute nur eine kleine Änderung vorgenommen. Für eine bessere Benutzererfahrung wurde in der unteren Rechten Ecke der Page ein Button mit GitHub-Logo hinzugefügt, um schnell und einfach zum Repository zu kommen. Wahrscheinlich sollten wir demnächst eine den dev branch in den main branch mergen, da wir eine lauffähige Version des Projekts haben.
+Im Frontend wurde heute nur eine kleine Änderung vorgenommen. Für eine bessere Benutzererfahrung wurde in der unteren Rechten Ecke der Page ein Button mit GitHub-Logo hinzugefügt, um schnell und einfach zum Repository zu kommen. Dieser wurde noch etwas mit kleinen Effekten ausgestattet. Wahrscheinlich sollten wir demnächst den dev branch in den main branch mergen, da wir eine lauffähige Version des Projekts haben.
 
 # 17.06.2025
 # 24.06.2025
