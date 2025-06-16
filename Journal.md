@@ -61,7 +61,8 @@ Im Frontend wurden die ersten grösseren Elemente des UI-Prototyps in die Applik
 
 Im Backend haben wir nichts geändert und es werden wahrscheinlich keine grossen Änderungen im Backend mehr folgen.
 
-# 10.06.2025 (ÜK)
+# 10.06.2025
+ÜK
 
 # 11.06.2025
 
