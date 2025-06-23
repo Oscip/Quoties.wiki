@@ -71,4 +71,7 @@ Im Backend haben wir nichts geändert und es werden wahrscheinlich keine grossen
 Im Frontend wurde heute nur eine kleine Änderung vorgenommen. Für eine bessere Benutzererfahrung wurde in der unteren Rechten Ecke der Page ein Button mit GitHub-Logo hinzugefügt, um schnell und einfach zum Repository zu kommen. Dieser wurde noch etwas mit kleinen Effekten ausgestattet. Wahrscheinlich sollten wir demnächst den dev branch in den main branch mergen, da wir eine lauffähige Version des Projekts haben.
 
 # 17.06.2025
+
+Im Backend und Frontend gab es Probleme mit den Verknüpfung den übertragen der Daten. Im Backend wurden die Daten richtig in einem JSON geparst und im Frontend wurde es auch richtig angenommen. Es gab auch Probleme mit de Cross-Origin es nicht immer richtig akzeptiert wurde. Nachdem wir es konfiguriert haben, hat es funktioniert. Dann haben wir auch Fehlern bei der responisvnes von bestimmten Komponenten bemerkt, die haben wir dannach auch behoben und sind auch noch an andere Probleme noch daran. Dann sollte es gut genug sein, um in den main zu Mergen.
+
 # 24.06.2025
